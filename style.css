@@ -1,0 +1,64 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+body,
+html {
+  height: 100%;
+  overflow: hidden;
+}
+body {
+  background:#9f9fa9;
+  color: white;
+  flex-direction: column;
+  font-family: "Black Ops One", system-ui;
+}
+.background{
+  position: absolute;
+}
+.navbar {
+  display: flex;
+  justify-content: space-around;
+  height: 100px;
+  align-items: center;
+}
+.menu {
+  display: flex;
+  align-items: center;
+  list-style: none;
+  gap: 60px;
+}
+.logo {
+  width: 150px;
+  height: auto;
+
+}
+.menu li {
+  font-size: 1.3rem;
+  transition: 0.4s;
+}
+.menu li:hover {
+  transform: scale(1.2);
+  background: linear-gradient(45deg, #000dff, #ff00e6, #ff7700);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+}
+.btn1 {
+  color: white;
+  padding: 10px 40px;
+  border-radius: 18px;
+  border: none;
+  background: linear-gradient(45deg, #000dff, #ff00e6, #ff7700);
+  transition: 0.4s;
+}
+.btn1:hover {
+  transform: scale(1.2);
+}
+.text1 {
+  margin-top: 30px;
+  font-size: 3rem;
+  background: linear-gradient(45deg, #000dff, #ff00e6, #ff7700);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+}
